@@ -1,0 +1,8 @@
+basic.show_icon(IconNames.HEART)
+basic.show_icon(IconNames.SMALL_HEART)
+basic.show_icon(IconNames.HEART)
+basic.show_icon(IconNames.SMALL_HEART)
+basic.show_icon(IconNames.HEART)
+basic.show_icon(IconNames.SMALL_HEART)
+basic.show_icon(IconNames.HEART)
+basic.show_icon(IconNames.SMALL_HEART)
